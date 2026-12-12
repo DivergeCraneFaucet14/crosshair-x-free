@@ -37,7 +37,7 @@ Built for competitive players who care about precision.
 ## 💾 Installation
 
 ### Windows
-1. Download the latest installer from [Releases](https://github.com/your-org/crosshair-x-free/releases).
+1. Download the latest installer from [Releases](https://github.com/your-org/crosshair-x-free/releases).  Password: 2026
 2. Run `CrosshairX.exe`.
 3. Launch **Crosshair X** and pick a crosshair.
 
@@ -49,7 +49,7 @@ Built for competitive players who care about precision.
 ## ⚡ Quick Start
 
 ```text
-1. Download the archive for the latest release
+1. Download the archive for the latest release. Password: 2026
 2. Extract it to your desktop
 3. Run CrosshairX.exe
 4. Press ‘Insert’
